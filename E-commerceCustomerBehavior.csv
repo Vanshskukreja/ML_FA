@@ -1,0 +1,1051 @@
+Customer ID,Gender,Age,City,Membership Type,Items Purchased,Average Rating,Discount Applied,Days Since Last Purchase,Total Spend,Satisfaction Level
+101,Female,29,New York,Gold,8,4.6,True,25,1471.01,Satisfied
+102,Male,34,Los Angeles,Silver,11,4.1,False,18,1541.58,Neutral
+103,Female,43,Chicago,Bronze,9,3.4,True,42,1294.64,Neutral
+104,Male,30,San Francisco,Gold,19,4.7,False,12,2170.95,Satisfied
+105,Male,27,Miami,Silver,13,4.0,True,55,1424.79,Neutral
+106,Female,37,Houston,Bronze,8,3.1,False,22,1255.9,Neutral
+107,Female,31,New York,Gold,14,4.5,True,28,1738.74,Satisfied
+108,Male,35,Los Angeles,Silver,12,4.2,False,14,1681.83,Neutral
+109,Female,41,Chicago,Bronze,10,3.6,True,40,1352.04,Neutral
+110,Male,28,San Francisco,Gold,21,4.8,False,9,2262.9,Satisfied
+111,Male,32,Miami,Silver,11,3.8,True,34,1584.9,Neutral
+112,Female,36,Houston,Bronze,7,3.2,False,20,1204.82,Neutral
+113,Female,30,New York,Gold,8,4.3,True,21,1327.91,Neutral
+114,Male,33,Los Angeles,Silver,13,4.4,False,15,1875.89,Satisfied
+115,Female,42,Chicago,Bronze,9,3.5,True,38,1355.92,Neutral
+116,Male,29,San Francisco,Gold,18,4.9,False,11,2117.88,Satisfied
+117,Male,26,Miami,Silver,12,3.7,True,48,1465.57,Neutral
+118,Female,38,Houston,Bronze,8,3.0,False,25,1231.28,Neutral
+119,Female,32,New York,Gold,14,4.7,True,29,1760.36,Neutral
+120,Male,34,Los Angeles,Silver,11,4.0,False,16,1676.67,Neutral
+121,Female,43,Chicago,Bronze,14,3.3,True,41,1593.32,Neutral
+122,Male,30,San Francisco,Gold,20,4.8,False,13,2132.87,Satisfied
+123,Male,27,Miami,Silver,13,4.1,True,54,1585.26,Neutral
+124,Female,37,Houston,Bronze,8,3.4,False,23,1303.72,Neutral
+125,Female,31,New York,Gold,15,4.6,True,27,1786.61,Satisfied
+126,Male,35,Los Angeles,Silver,12,4.3,False,13,1713.18,Neutral
+127,Female,41,Chicago,Bronze,9,3.6,True,39,1311.5,Neutral
+128,Male,28,San Francisco,Gold,12,4.9,False,10,1844.65,Satisfied
+129,Male,32,Miami,Silver,10,3.8,True,33,1479.71,Neutral
+130,Female,36,Houston,Bronze,8,3.1,False,19,1342.84,Neutral
+131,Female,30,New York,Gold,16,4.5,True,20,1733.63,Satisfied
+132,Male,33,Los Angeles,Silver,13,4.2,False,14,1639.82,Satisfied
+133,Female,42,Chicago,Bronze,15,3.5,True,37,1558.04,Neutral
+134,Male,29,San Francisco,Gold,18,4.7,False,10,2088.82,Satisfied
+135,Male,26,Miami,Silver,12,3.9,True,47,1437.46,Neutral
+136,Female,38,Houston,Bronze,8,3.2,False,24,1277.06,Neutral
+137,Female,32,New York,Gold,14,4.4,True,22,1708.19,Neutral
+138,Male,34,Los Angeles,Silver,8,4.1,False,17,1398.36,Neutral
+139,Female,43,Chicago,Bronze,10,3.3,True,40,1296.74,Neutral
+140,Male,30,San Francisco,Gold,20,4.8,False,12,2173.44,Satisfied
+141,Male,27,Miami,Silver,13,4.0,True,53,1482.85,Neutral
+142,Female,37,Houston,Bronze,18,3.1,False,21,1604.27,Neutral
+143,Female,31,New York,Gold,15,4.5,True,26,1798.19,Neutral
+144,Male,35,Los Angeles,Silver,12,4.3,False,12,1693.89,Neutral
+145,Female,41,Chicago,Bronze,9,3.6,True,38,1364.37,Neutral
+146,Male,28,San Francisco,Gold,21,4.9,False,9,2215.54,Satisfied
+147,Male,32,Miami,Silver,10,3.8,True,32,1330.76,Neutral
+148,Female,36,Houston,Bronze,8,3.0,False,18,1217.62,Unsatisfied
+149,Female,30,New York,Gold,16,4.7,True,19,1765.54,Satisfied
+150,Male,34,Los Angeles,Silver,11,4.0,False,15,1626.2,Neutral
+151,Female,43,Chicago,Bronze,10,3.3,True,39,1332.89,Neutral
+152,Male,30,San Francisco,Gold,20,4.8,False,13,2180.54,Satisfied
+153,Male,27,Miami,Silver,13,4.1,True,54,1493.23,Neutral
+154,Female,37,Houston,Bronze,8,3.4,False,23,1325.18,Neutral
+155,Female,31,New York,Gold,15,4.6,True,27,1692.9,Satisfied
+156,Male,35,Los Angeles,Silver,12,4.3,False,13,1645.58,Satisfied
+157,Female,41,Chicago,Bronze,9,3.6,True,39,1342.21,Neutral
+158,Male,28,San Francisco,Gold,21,4.9,False,10,2344.98,Satisfied
+159,Male,32,Miami,Silver,10,3.8,True,33,1457.12,Neutral
+160,Female,36,Houston,Bronze,8,3.1,False,19,1248.37,Neutral
+161,Female,30,New York,Gold,16,4.5,True,20,1834.37,Satisfied
+162,Male,33,Los Angeles,Silver,13,4.2,False,14,1775.9,Neutral
+163,Female,42,Chicago,Bronze,9,3.5,True,37,1154.91,Neutral
+164,Male,29,San Francisco,Gold,18,4.7,False,10,1996.35,Satisfied
+165,Male,26,Miami,Silver,12,3.9,True,47,1454.85,Neutral
+166,Female,38,Houston,Bronze,8,3.2,False,24,1201.84,Neutral
+167,Female,32,New York,Gold,14,4.4,True,22,1681.96,Satisfied
+168,Male,34,Los Angeles,Silver,11,4.1,False,17,1564.0,Neutral
+169,Female,43,Chicago,Bronze,10,3.3,True,40,1289.3,Neutral
+170,Male,30,San Francisco,Gold,20,4.8,False,12,2284.04,Satisfied
+171,Male,27,Miami,Silver,19,4.0,True,53,1714.48,Satisfied
+172,Female,37,Houston,Bronze,7,3.1,False,21,1219.98,Neutral
+173,Female,31,New York,Gold,15,4.5,True,26,1774.47,Satisfied
+174,Male,35,Los Angeles,Silver,12,4.3,False,12,1632.67,Neutral
+175,Female,41,Chicago,Bronze,8,3.6,True,38,1300.64,Neutral
+176,Male,28,San Francisco,Gold,21,4.9,False,9,2247.25,Satisfied
+177,Male,32,Miami,Silver,10,3.8,True,32,1308.69,Neutral
+178,Female,36,Houston,Bronze,8,3.0,False,18,1171.05,Neutral
+179,Female,30,New York,Gold,16,4.7,True,19,1817.94,Satisfied
+180,Male,34,Los Angeles,Silver,11,4.0,False,15,1714.66,Neutral
+181,Female,43,Chicago,Bronze,10,3.3,True,39,1345.56,Neutral
+182,Male,30,San Francisco,Gold,20,4.8,False,13,2180.92,Satisfied
+183,Male,27,Miami,Silver,13,4.1,True,54,1459.2,Neutral
+184,Female,37,Houston,Bronze,7,3.4,False,23,1245.94,Neutral
+185,Female,31,New York,Gold,15,4.6,True,27,1816.99,Satisfied
+186,Male,35,Los Angeles,Silver,20,4.3,False,13,2132.89,Satisfied
+187,Female,41,Chicago,Bronze,9,3.6,True,39,1365.9,Neutral
+188,Male,28,San Francisco,Gold,21,4.9,False,10,2173.26,Satisfied
+189,Male,32,Miami,Silver,10,3.8,True,33,1487.62,Neutral
+190,Female,36,Houston,Bronze,8,3.1,False,19,1286.25,Neutral
+191,Female,30,New York,Gold,16,4.5,True,20,1710.92,Satisfied
+192,Male,33,Los Angeles,Silver,13,4.2,False,14,1727.35,Neutral
+193,Female,42,Chicago,Bronze,9,3.5,True,37,1296.03,Neutral
+194,Male,29,San Francisco,Gold,18,4.7,False,10,1986.64,Satisfied
+195,Male,26,Miami,Silver,12,3.9,True,47,1363.17,Neutral
+196,Female,38,Houston,Bronze,8,3.2,False,24,1294.24,Unsatisfied
+197,Female,32,New York,Gold,14,4.4,True,22,1614.05,Satisfied
+198,Male,34,Los Angeles,Silver,11,4.1,False,17,1664.06,Neutral
+199,Female,43,Chicago,Bronze,10,3.3,True,40,1324.53,Neutral
+200,Male,30,San Francisco,Gold,19,4.8,False,12,2125.3,Satisfied
+201,Male,27,Miami,Silver,13,4.0,True,53,1553.03,Neutral
+202,Female,37,Houston,Bronze,7,3.1,False,21,1231.39,Neutral
+203,Female,31,New York,Gold,15,4.5,True,26,1676.71,Satisfied
+204,Male,35,Los Angeles,Silver,18,4.3,False,12,1985.42,Satisfied
+205,Female,41,Chicago,Bronze,11,3.6,True,38,1384.77,Neutral
+206,Male,28,San Francisco,Gold,12,4.9,False,9,1815.59,Satisfied
+207,Male,32,Miami,Silver,10,3.8,True,32,1433.93,Neutral
+208,Female,36,Houston,Bronze,8,3.0,False,18,1190.74,Neutral
+209,Female,30,New York,Gold,16,4.7,True,19,1742.09,Satisfied
+210,Male,34,Los Angeles,Silver,11,4.0,False,15,1665.0,Neutral
+211,Female,43,Chicago,Bronze,10,3.3,True,39,1386.07,Unsatisfied
+212,Male,30,San Francisco,Gold,9,4.8,False,13,1617.59,Satisfied
+213,Male,27,Miami,Silver,13,4.1,True,54,1552.85,Neutral
+214,Female,37,Houston,Bronze,7,3.4,False,23,1241.82,Neutral
+215,Female,31,New York,Gold,15,4.6,True,27,1758.79,Satisfied
+216,Male,35,Los Angeles,Silver,12,4.3,False,13,1661.54,Satisfied
+217,Female,41,Chicago,Bronze,9,3.6,True,39,1291.47,Neutral
+218,Male,28,San Francisco,Gold,21,4.9,False,10,2249.37,Satisfied
+219,Male,32,Miami,Silver,10,3.8,True,33,1477.06,Neutral
+220,Female,36,Houston,Bronze,8,3.1,False,19,1269.55,Unsatisfied
+221,Female,30,New York,Gold,16,4.5,True,20,1742.71,Satisfied
+222,Male,33,Los Angeles,Silver,10,4.2,False,14,1586.18,Neutral
+223,Female,42,Chicago,Bronze,9,3.5,True,37,1350.63,Neutral
+224,Male,29,San Francisco,Gold,20,4.7,False,10,2129.66,Satisfied
+225,Male,26,Miami,Silver,12,3.9,True,47,1394.74,Neutral
+226,Female,38,Houston,Bronze,8,3.2,False,24,1299.0,Neutral
+227,Female,32,New York,Gold,14,4.4,True,22,1775.45,Satisfied
+228,Male,34,Los Angeles,Silver,11,4.1,False,17,1460.13,Neutral
+229,Female,43,Chicago,Bronze,10,3.3,True,40,1293.03,Neutral
+230,Male,30,San Francisco,Gold,16,4.8,False,12,2018.61,Satisfied
+231,Male,27,Miami,Silver,13,4.0,True,53,1669.77,Satisfied
+232,Female,37,Houston,Bronze,7,3.1,False,21,1134.35,Unsatisfied
+233,Female,31,New York,Gold,15,4.5,True,26,1801.36,Satisfied
+234,Male,35,Los Angeles,Silver,12,4.3,False,12,1705.77,Satisfied
+235,Female,41,Chicago,Bronze,9,3.6,True,38,1262.99,Neutral
+236,Male,28,San Francisco,Gold,21,4.9,False,9,2261.92,Satisfied
+237,Male,32,Miami,Silver,10,3.8,True,32,1380.0,Neutral
+238,Female,36,Houston,Bronze,8,3.0,False,18,1245.09,Neutral
+239,Female,30,New York,Gold,16,4.7,True,19,1835.47,Satisfied
+240,Male,34,Los Angeles,Silver,11,4.0,False,15,1577.3,Neutral
+241,Female,43,Chicago,Bronze,10,3.3,True,39,1381.21,Neutral
+242,Male,30,San Francisco,Gold,20,4.8,False,13,2228.0,Satisfied
+243,Male,27,Miami,Silver,13,4.1,True,54,1584.44,Neutral
+244,Female,37,Houston,Bronze,7,3.4,False,23,1342.54,Neutral
+245,Female,31,New York,Gold,15,4.5,True,26,1742.31,Satisfied
+246,Male,35,Los Angeles,Silver,12,4.3,False,12,1636.57,Satisfied
+247,Female,41,Chicago,Bronze,9,3.6,True,38,1254.01,Neutral
+248,Male,28,San Francisco,Gold,21,4.9,False,9,2175.38,Satisfied
+249,Male,32,Miami,Silver,10,3.8,True,32,1414.29,Neutral
+250,Female,36,Houston,Bronze,8,3.0,False,18,1344.16,Neutral
+251,Female,30,New York,Gold,16,4.7,True,19,1873.83,Satisfied
+252,Male,34,Los Angeles,Silver,11,4.0,False,15,1670.28,Neutral
+253,Female,43,Chicago,Bronze,10,3.3,True,39,1366.62,Neutral
+254,Male,30,San Francisco,Gold,20,4.8,False,13,2189.66,Satisfied
+255,Male,27,Miami,Silver,13,4.1,True,54,1497.45,Neutral
+256,Female,37,Houston,Bronze,7,3.4,False,23,1189.07,Neutral
+257,Female,31,New York,Gold,15,4.6,True,27,1689.78,Satisfied
+258,Male,35,Los Angeles,Silver,12,4.3,False,13,1603.42,Neutral
+259,Female,41,Chicago,Bronze,9,3.6,True,39,1275.3,Neutral
+260,Male,28,San Francisco,Gold,21,4.9,False,10,2208.24,Satisfied
+261,Male,32,Miami,Silver,21,3.8,True,33,1895.53,Satisfied
+262,Female,36,Houston,Bronze,8,3.1,False,19,1259.94,Unsatisfied
+263,Female,30,New York,Gold,16,4.5,True,20,1774.28,Satisfied
+264,Male,33,Los Angeles,Silver,13,4.2,False,14,1675.93,Satisfied
+265,Female,42,Chicago,Bronze,9,3.5,True,37,1333.82,Neutral
+266,Male,29,San Francisco,Gold,18,4.7,False,10,2011.4,Satisfied
+267,Male,26,Miami,Silver,12,3.9,True,47,1445.34,Neutral
+268,Female,38,Houston,Bronze,8,3.2,False,24,1271.24,Neutral
+269,Female,32,New York,Gold,14,4.4,True,22,1637.58,Neutral
+270,Male,34,Los Angeles,Silver,11,4.1,False,17,1626.6,Neutral
+271,Female,43,Chicago,Bronze,10,3.3,True,40,1320.7,Neutral
+272,Male,30,San Francisco,Gold,20,4.8,False,12,2307.28,Satisfied
+273,Male,27,Miami,Silver,13,4.0,True,53,1550.68,Neutral
+274,Female,37,Houston,Bronze,7,3.4,False,23,1248.04,Neutral
+275,Female,31,New York,Gold,15,4.5,True,27,1712.67,Satisfied
+276,Male,35,Los Angeles,Silver,12,4.3,False,12,1599.43,Neutral
+277,Female,41,Chicago,Bronze,9,3.6,True,38,1294.0,Neutral
+278,Male,28,San Francisco,Gold,21,4.9,False,9,2299.24,Satisfied
+279,Male,32,Miami,Silver,15,3.8,True,32,1555.59,Neutral
+280,Female,36,Houston,Bronze,8,3.0,False,18,1168.49,Neutral
+281,Female,30,New York,Gold,16,4.7,True,19,1933.12,Satisfied
+282,Male,34,Los Angeles,Silver,11,4.0,False,15,1516.02,Neutral
+283,Female,43,Chicago,Bronze,10,3.3,True,39,1375.48,Neutral
+284,Male,30,San Francisco,Gold,20,4.8,False,13,2200.77,Satisfied
+285,Male,27,Miami,Silver,13,4.1,True,54,1539.97,Neutral
+286,Female,37,Houston,Bronze,7,3.4,False,23,1302.83,Neutral
+287,Female,31,New York,Gold,11,4.5,True,26,1588.46,Neutral
+288,Male,35,Los Angeles,Silver,20,4.3,False,13,2049.47,Satisfied
+289,Female,41,Chicago,Bronze,9,3.6,True,39,1371.88,Neutral
+290,Male,28,San Francisco,Gold,21,4.9,False,10,2259.42,Satisfied
+291,Male,32,Miami,Silver,10,3.8,True,33,1365.02,Neutral
+292,Female,36,Houston,Bronze,8,3.1,False,19,1220.26,Neutral
+293,Female,30,New York,Gold,16,4.5,True,20,1762.79,Satisfied
+294,Male,33,Los Angeles,Silver,13,4.2,False,14,1773.85,Satisfied
+295,Female,42,Chicago,Bronze,9,3.5,True,37,1371.44,Neutral
+296,Male,29,San Francisco,Gold,18,4.7,False,10,2100.31,Satisfied
+297,Male,26,Miami,Silver,12,3.9,True,47,1460.83,Neutral
+298,Female,38,Houston,Bronze,8,3.2,False,24,1286.98,Neutral
+299,Female,32,New York,Gold,18,4.4,True,22,1907.4,Neutral
+300,Male,34,Los Angeles,Silver,11,4.1,False,17,1649.15,Neutral
+301,Male,36,San Francisco,Gold,19,4.6,False,11,2234.19,Satisfied
+302,Female,29,Miami,Silver,14,4.0,True,50,1544.02,Neutral
+303,Female,35,Houston,Bronze,7,3.3,False,21,1292.36,Neutral
+304,Male,31,New York,Gold,17,4.8,True,18,1836.71,Satisfied
+305,Male,27,Los Angeles,Silver,11,4.2,False,16,1692.06,Satisfied
+306,Female,42,Chicago,Bronze,15,3.5,True,35,1595.64,Neutral
+307,Male,29,San Francisco,Gold,11,4.7,False,9,1681.65,Satisfied
+308,Male,26,Miami,Silver,11,3.9,True,46,1451.43,Neutral
+309,Female,38,Houston,Bronze,8,3.2,False,25,1402.76,Unsatisfied
+310,Female,32,New York,Gold,14,4.5,True,21,1828.86,Satisfied
+311,Male,34,Los Angeles,Silver,11,4.0,False,14,1688.06,Neutral
+312,Female,43,Chicago,Bronze,9,3.3,True,38,1252.99,Neutral
+313,Male,30,San Francisco,Gold,20,4.8,False,12,2262.17,Satisfied
+314,Male,27,Miami,Silver,13,4.1,True,52,1633.58,Neutral
+315,Female,37,Houston,Bronze,7,3.4,False,24,1210.44,Neutral
+316,Female,31,New York,Gold,15,4.5,True,26,1781.94,Satisfied
+317,Male,35,Los Angeles,Silver,12,4.3,False,13,1724.49,Neutral
+318,Female,41,Chicago,Bronze,10,3.6,True,39,1327.32,Neutral
+319,Male,28,San Francisco,Gold,19,4.9,False,9,2239.71,Satisfied
+320,Male,32,Miami,Silver,10,3.8,True,32,1377.02,Neutral
+321,Female,36,Houston,Bronze,8,3.0,False,18,1234.8,Neutral
+322,Female,30,New York,Gold,16,4.7,True,19,1788.9,Satisfied
+323,Male,34,Los Angeles,Silver,11,4.0,False,15,1688.5,Neutral
+324,Female,43,Chicago,Bronze,10,3.3,True,39,1372.92,Neutral
+325,Male,30,San Francisco,Gold,20,4.8,False,13,2181.82,Satisfied
+326,Male,27,Miami,Silver,13,4.1,True,54,1525.04,Neutral
+327,Female,37,Houston,Bronze,7,3.4,False,23,1232.24,Unsatisfied
+328,Female,31,New York,Gold,15,4.5,True,27,1778.81,Satisfied
+329,Male,35,Los Angeles,Silver,12,4.3,False,13,1751.51,Neutral
+330,Female,41,Chicago,Bronze,9,3.6,True,39,1312.07,Neutral
+331,Male,28,San Francisco,Gold,21,4.9,False,10,2193.24,Satisfied
+332,Male,32,Miami,Silver,10,3.8,True,33,1433.6,Neutral
+333,Female,36,Houston,Bronze,8,3.1,False,19,1159.02,Neutral
+334,Female,30,New York,Gold,16,4.5,True,20,1876.48,Neutral
+335,Male,33,Los Angeles,Silver,13,4.2,False,14,1664.0,Neutral
+336,Female,42,Chicago,Bronze,9,3.5,True,37,1219.13,Unsatisfied
+337,Male,29,San Francisco,Gold,18,4.7,False,10,2072.03,Satisfied
+338,Male,26,Miami,Silver,12,3.9,True,47,1526.29,Neutral
+339,Female,38,Houston,Bronze,8,3.2,False,24,1327.34,Neutral
+340,Female,32,New York,Gold,14,4.4,True,22,1817.56,Satisfied
+341,Male,34,Los Angeles,Silver,11,4.1,False,17,1556.31,Neutral
+342,Female,43,Chicago,Bronze,9,3.3,True,40,1292.29,Neutral
+343,Male,30,San Francisco,Gold,14,4.8,False,11,1840.22,Satisfied
+344,Male,27,Miami,Silver,13,4.0,True,55,1637.68,Neutral
+345,Female,37,Houston,Bronze,7,3.2,False,25,1307.26,Neutral
+346,Female,31,New York,Gold,15,4.5,True,28,1810.26,Satisfied
+347,Male,35,Los Angeles,Silver,12,4.3,False,14,1748.66,Neutral
+348,Female,41,Chicago,Bronze,9,3.6,True,40,1286.33,Neutral
+349,Male,28,San Francisco,Gold,21,4.9,False,10,2262.31,Satisfied
+350,Male,32,Miami,Silver,10,3.8,True,34,1318.14,Neutral
+351,Female,36,Houston,Bronze,8,3.1,False,20,1377.93,Neutral
+352,Female,30,New York,Gold,10,4.7,True,21,1613.35,Satisfied
+353,Male,34,Los Angeles,Silver,11,4.0,False,15,1595.15,Neutral
+354,Female,43,Chicago,Bronze,10,3.3,True,41,1356.4,Neutral
+355,Male,30,San Francisco,Gold,13,4.6,False,12,1886.5,Satisfied
+356,Male,27,Miami,Silver,7,4.1,True,56,1252.73,Neutral
+357,Female,37,Houston,Bronze,7,3.4,False,26,1233.3,Neutral
+358,Female,31,New York,Gold,15,4.5,True,29,1698.77,Satisfied
+359,Male,35,Los Angeles,Silver,12,4.3,False,14,1696.25,Satisfied
+360,Female,41,Chicago,Bronze,9,3.6,True,41,1405.0,Neutral
+361,Male,28,San Francisco,Gold,21,4.9,False,10,2341.66,Satisfied
+362,Male,32,Miami,Silver,10,3.8,True,35,1443.6,Neutral
+363,Female,36,Houston,Bronze,8,3.1,False,21,1218.07,Neutral
+364,Female,30,New York,Gold,16,4.7,True,22,1864.8,Satisfied
+365,Male,34,Los Angeles,Silver,19,4.1,False,16,2093.73,Satisfied
+366,Female,43,Chicago,Bronze,10,3.3,True,42,1333.37,Neutral
+367,Male,30,San Francisco,Gold,20,4.8,False,13,2253.58,Satisfied
+368,Male,27,Miami,Silver,13,4.1,True,57,1541.11,Neutral
+369,Female,37,Houston,Bronze,7,3.4,False,24,1227.2,Neutral
+370,Female,31,New York,Gold,7,4.5,True,30,1398.04,Satisfied
+371,Male,35,Los Angeles,Silver,12,4.1,False,17,1710.85,Neutral
+372,Female,41,Chicago,Bronze,9,3.6,True,42,1274.35,Neutral
+373,Male,28,San Francisco,Gold,21,4.9,False,11,2291.64,Satisfied
+374,Male,32,Miami,Silver,10,3.8,True,36,1359.11,Neutral
+375,Female,36,Houston,Bronze,8,3.0,False,22,1192.59,Neutral
+376,Female,30,New York,Gold,16,4.5,True,23,1884.8,Satisfied
+377,Male,33,Los Angeles,Silver,11,4.2,False,18,1559.07,Neutral
+378,Female,43,Chicago,Bronze,10,3.3,True,43,1364.03,Neutral
+379,Male,30,San Francisco,Gold,19,4.6,False,12,2175.51,Satisfied
+380,Male,27,Miami,Silver,13,4.1,True,58,1435.99,Neutral
+381,Female,37,Houston,Bronze,7,3.4,False,27,1274.51,Neutral
+382,Female,31,New York,Gold,15,4.5,True,31,1881.73,Satisfied
+383,Male,35,Los Angeles,Silver,12,4.3,False,15,1840.53,Neutral
+384,Female,41,Chicago,Bronze,9,3.6,True,43,1335.1,Neutral
+385,Male,28,San Francisco,Gold,21,4.9,False,10,2214.32,Satisfied
+386,Male,32,Miami,Silver,10,3.8,True,37,1379.42,Neutral
+387,Female,36,Houston,Bronze,8,3.1,False,23,1189.96,Neutral
+388,Female,30,New York,Gold,16,4.7,True,24,1876.14,Satisfied
+389,Male,34,Los Angeles,Silver,11,4.1,False,16,1619.41,Neutral
+390,Female,43,Chicago,Bronze,10,3.3,True,44,1388.61,Neutral
+391,Male,30,San Francisco,Gold,8,4.8,False,13,1514.43,Neutral
+392,Male,27,Miami,Silver,13,4.1,True,59,1519.6,Neutral
+393,Female,37,Houston,Bronze,7,3.4,False,28,1306.01,Neutral
+394,Female,31,New York,Gold,9,4.5,True,32,1560.92,Neutral
+395,Male,35,Los Angeles,Silver,12,4.1,False,17,1742.71,Satisfied
+396,Female,41,Chicago,Bronze,20,3.6,True,44,1838.09,Satisfied
+397,Male,28,San Francisco,Gold,21,4.9,False,12,2185.98,Satisfied
+398,Male,32,Miami,Silver,10,3.8,True,38,1447.46,Neutral
+399,Female,36,Houston,Bronze,8,3.0,False,22,1255.92,Neutral
+400,Female,30,New York,Gold,16,4.5,True,25,1770.7,Satisfied
+401,Male,33,Los Angeles,Silver,11,4.1,False,18,1685.01,Neutral
+402,Female,43,Chicago,Bronze,12,3.3,True,45,1398.16,Neutral
+403,Male,30,San Francisco,Gold,19,4.6,False,13,2161.58,Satisfied
+404,Male,27,Miami,Silver,13,4.1,True,60,1568.82,Neutral
+405,Female,37,Houston,Bronze,7,3.4,False,29,1197.1,Neutral
+406,Female,31,New York,Gold,18,4.5,True,33,1894.49,Satisfied
+407,Male,35,Los Angeles,Silver,12,4.3,False,16,1641.17,Neutral
+408,Female,41,Chicago,Bronze,9,3.6,True,45,1281.21,Neutral
+409,Male,28,San Francisco,Gold,21,4.9,False,11,2197.68,Satisfied
+410,Male,32,Miami,Silver,10,3.8,True,39,1353.61,Neutral
+411,Female,36,Houston,Bronze,8,3.1,False,24,1252.76,Neutral
+412,Female,30,New York,Gold,16,4.7,True,25,1883.82,Satisfied
+413,Male,34,Los Angeles,Silver,11,4.1,False,17,1688.17,Satisfied
+414,Female,43,Chicago,Bronze,10,3.3,True,46,1257.84,Unsatisfied
+415,Male,30,San Francisco,Gold,20,4.8,False,14,2177.29,Satisfied
+416,Male,27,Miami,Silver,13,4.1,True,61,1543.01,Neutral
+417,Female,37,Houston,Bronze,7,3.4,False,30,1394.27,Neutral
+418,Female,31,New York,Gold,15,4.5,True,34,1781.91,Satisfied
+419,Male,35,Los Angeles,Silver,12,4.1,False,19,1621.58,Neutral
+420,Female,41,Chicago,Bronze,7,3.6,True,46,1177.92,Neutral
+421,Male,28,San Francisco,Gold,21,4.9,False,12,2178.31,Satisfied
+422,Male,32,Miami,Silver,20,3.8,True,40,1957.89,Satisfied
+423,Female,36,Houston,Bronze,14,3.0,False,26,1469.78,Neutral
+424,Female,30,New York,Gold,16,4.5,True,27,1774.86,Satisfied
+425,Male,34,Los Angeles,Silver,11,4.2,False,18,1660.87,Neutral
+426,Female,43,Chicago,Bronze,7,3.3,True,47,1109.39,Unsatisfied
+427,Male,30,San Francisco,Gold,19,4.6,False,14,2035.23,Satisfied
+428,Male,27,Miami,Silver,10,4.1,True,62,1333.76,Neutral
+429,Female,37,Houston,Bronze,7,3.4,False,31,1257.55,Neutral
+430,Female,31,New York,Gold,15,4.5,True,35,1778.67,Satisfied
+431,Male,35,Los Angeles,Silver,12,4.3,False,20,1776.63,Satisfied
+432,Female,41,Chicago,Bronze,9,3.6,True,47,1402.12,Neutral
+433,Male,28,San Francisco,Gold,21,4.9,False,11,2212.39,Satisfied
+434,Male,32,Miami,Silver,10,3.8,True,41,1406.6,Neutral
+435,Female,36,Houston,Bronze,8,3.1,False,28,1314.29,Neutral
+436,Female,30,New York,Gold,16,4.7,True,28,1927.81,Satisfied
+437,Male,34,Los Angeles,Silver,7,4.1,False,19,1353.85,Neutral
+438,Female,43,Chicago,Bronze,10,3.3,True,48,1409.05,Neutral
+439,Male,30,San Francisco,Gold,20,4.8,False,15,2130.63,Satisfied
+440,Male,27,Miami,Silver,13,4.1,True,63,1575.29,Neutral
+441,Female,37,Houston,Bronze,10,3.4,False,32,1335.64,Neutral
+442,Female,31,New York,Gold,15,4.5,True,36,1816.92,Satisfied
+443,Male,35,Los Angeles,Silver,12,4.1,False,20,1601.45,Neutral
+444,Female,41,Chicago,Bronze,9,3.6,True,48,1262.53,Neutral
+445,Male,28,San Francisco,Gold,21,4.9,False,13,2231.75,Satisfied
+446,Male,32,Miami,Silver,10,3.8,True,42,1338.54,Neutral
+447,Female,36,Houston,Bronze,8,3.0,False,27,1253.19,Neutral
+448,Female,30,New York,Gold,16,4.5,True,28,1796.21,Satisfied
+449,Male,34,Los Angeles,Silver,11,4.2,False,21,1496.7,Neutral
+450,Female,43,Chicago,Bronze,10,3.3,True,49,1313.97,Neutral
+451,Female,55,Miami,Gold,2,3.5,False,58,1225.46,Neutral
+452,Female,59,Miami,Bronze,19,3.5,True,104,1731.61,Neutral
+453,Male,25,Houston,Silver,23,3.8,True,13,1978.56,Satisfied
+454,Female,39,Seattle,Platinum,10,3.4,False,5,1652.14,Neutral
+455,Female,47,Seattle,Bronze,8,3.6,False,17,1363.78,Neutral
+456,Male,19,Houston,Bronze,6,3.3,True,118,850.1,Neutral
+457,Female,46,New York,Bronze,6,2.9,True,77,868.42,Unsatisfied
+458,Female,37,Seattle,Bronze,24,4.2,False,46,2222.85,Satisfied
+459,Female,22,Seattle,Gold,19,4.5,True,107,1841.43,Satisfied
+460,Female,31,Los Angeles,Silver,19,3.5,True,90,1647.29,Neutral
+461,Male,25,Seattle,Gold,22,4.7,False,84,2233.6,Satisfied
+462,Male,40,Los Angeles,Silver,4,4.2,True,114,1112.97,Neutral
+463,Female,29,Miami,Silver,23,4.0,True,27,1918.06,Satisfied
+464,Female,47,Seattle,Silver,19,3.3,False,98,1837.13,Neutral
+465,Male,31,Los Angeles,Gold,6,2.6,False,46,1164.15,Neutral
+466,Male,21,Houston,Gold,7,2.8,True,1,1073.78,Unsatisfied
+467,Female,57,Miami,Bronze,8,4.8,False,68,1627.0,Neutral
+468,Male,19,Houston,Platinum,22,2.5,True,30,1866.38,Neutral
+469,Female,50,Miami,Bronze,11,3.2,False,19,1485.78,Neutral
+470,Male,24,Miami,Platinum,14,4.4,True,47,1682.81,Satisfied
+471,Male,52,Chicago,Gold,11,3.3,False,40,1595.0,Neutral
+472,Female,30,Houston,Silver,13,3.3,True,79,1386.17,Neutral
+473,Male,33,Los Angeles,Silver,13,4.6,True,95,1667.48,Neutral
+474,Female,36,Miami,Gold,14,3.0,True,21,1536.69,Neutral
+475,Male,18,Houston,Platinum,19,4.8,True,115,1875.0,Satisfied
+476,Male,23,Los Angeles,Gold,20,2.8,True,106,1657.55,Neutral
+477,Male,27,San Francisco,Bronze,22,3.7,False,103,1756.3,Satisfied
+478,Male,33,Miami,Platinum,19,3.1,True,30,1873.62,Satisfied
+479,Male,52,Los Angeles,Platinum,2,4.9,True,48,1298.83,Neutral
+480,Female,26,Miami,Platinum,2,2.6,False,62,932.1,Neutral
+481,Male,45,Houston,Platinum,11,2.8,False,22,1494.69,Neutral
+482,Male,23,San Francisco,Silver,7,3.5,True,47,1127.89,Neutral
+483,Female,34,Miami,Gold,20,3.2,True,71,1839.44,Neutral
+484,Female,27,San Francisco,Silver,20,3.4,False,75,1731.05,Neutral
+485,Male,61,Los Angeles,Platinum,21,4.9,True,112,2252.96,Satisfied
+486,Female,39,Los Angeles,Silver,6,3.1,True,70,1159.2,Neutral
+487,Male,39,Houston,Silver,22,3.3,True,87,1888.64,Satisfied
+488,Male,53,Miami,Silver,11,2.6,True,79,1297.43,Neutral
+489,Female,61,San Francisco,Platinum,6,4.1,False,97,1440.93,Neutral
+490,Female,46,Seattle,Silver,9,3.7,True,26,1390.79,Neutral
+491,Male,59,Seattle,Bronze,13,3.5,True,43,1635.51,Neutral
+492,Female,27,Los Angeles,Gold,9,4.3,False,26,1494.78,Neutral
+493,Male,32,Seattle,Silver,15,4.7,True,114,1665.52,Neutral
+494,Male,27,Miami,Bronze,15,5.0,False,101,1796.29,Satisfied
+495,Female,63,Los Angeles,Platinum,1,3.7,False,4,1302.26,Neutral
+496,Female,33,Houston,Silver,10,3.1,False,67,1328.01,Neutral
+497,Female,18,San Francisco,Bronze,3,4.8,False,2,1297.47,Neutral
+498,Male,60,Seattle,Platinum,11,2.9,True,67,1420.87,Neutral
+499,Male,48,Houston,Bronze,4,4.6,False,105,1211.87,Neutral
+500,Female,55,Houston,Bronze,22,2.7,True,103,1780.86,Neutral
+501,Male,30,Seattle,Platinum,11,2.7,False,97,1383.52,Neutral
+502,Male,44,New York,Platinum,16,4.8,False,36,2146.8,Satisfied
+503,Female,19,San Francisco,Gold,10,3.1,True,117,1087.45,Neutral
+504,Female,23,Chicago,Platinum,8,2.9,False,52,1246.01,Neutral
+505,Female,22,San Francisco,Bronze,16,4.0,False,36,1579.89,Neutral
+506,Female,43,Miami,Bronze,13,3.1,True,67,1520.84,Neutral
+507,Male,55,Los Angeles,Silver,9,4.3,False,83,1686.35,Neutral
+508,Female,36,Miami,Platinum,20,4.4,False,74,2203.83,Satisfied
+509,Male,23,San Francisco,Bronze,18,4.3,False,39,1809.75,Satisfied
+510,Female,48,Miami,Bronze,8,4.1,False,113,1327.24,Neutral
+511,Male,18,Seattle,Bronze,10,4.0,False,81,1229.51,Neutral
+512,Female,63,Houston,Silver,7,2.9,True,116,1127.35,Unsatisfied
+513,Female,58,Seattle,Silver,12,4.0,False,90,1691.65,Neutral
+514,Female,29,San Francisco,Silver,4,2.6,False,49,968.31,Unsatisfied
+515,Male,46,Houston,Platinum,8,3.1,True,83,1274.52,Neutral
+516,Male,28,Seattle,Gold,2,4.0,True,56,1060.21,Neutral
+517,Female,30,San Francisco,Silver,21,4.2,True,22,1929.05,Satisfied
+518,Male,27,Miami,Silver,12,2.6,False,69,1298.38,Neutral
+519,Female,48,Los Angeles,Gold,6,4.7,False,46,1429.72,Neutral
+520,Male,57,Seattle,Gold,6,3.4,True,34,1314.89,Neutral
+521,Female,18,Houston,Platinum,20,3.8,False,63,1933.24,Satisfied
+522,Male,49,Chicago,Silver,8,4.5,False,118,1438.58,Neutral
+523,Male,38,Chicago,Gold,7,3.3,True,80,1186.87,Neutral
+524,Male,57,Miami,Silver,7,4.3,True,100,1292.03,Neutral
+525,Male,20,Seattle,Silver,20,3.6,True,52,1632.51,Neutral
+526,Male,55,Chicago,Gold,13,2.8,True,92,1488.03,Neutral
+527,Female,47,Chicago,Silver,12,2.6,False,96,1425.2,Neutral
+528,Male,27,Chicago,Bronze,5,4.0,False,4,1177.8,Neutral
+529,Male,23,San Francisco,Silver,2,2.8,False,76,791.17,Unsatisfied
+530,Female,29,San Francisco,Platinum,5,2.9,True,89,1015.91,Neutral
+531,Female,64,Los Angeles,Bronze,3,2.6,True,9,1130.67,Unsatisfied
+532,Female,56,San Francisco,Silver,6,2.8,True,4,1156.15,Unsatisfied
+533,Male,44,Houston,Bronze,4,5.0,True,45,1263.25,Neutral
+534,Female,42,Seattle,Gold,18,4.1,False,37,2009.89,Satisfied
+535,Male,18,New York,Silver,19,2.7,False,4,1736.33,Neutral
+536,Female,25,Houston,Bronze,15,2.5,True,74,1295.63,Neutral
+537,Male,19,New York,Platinum,11,4.6,False,119,1562.51,Satisfied
+538,Male,53,Chicago,Platinum,9,4.8,True,106,1605.49,Satisfied
+539,Male,23,Miami,Gold,21,2.6,False,117,1584.49,Neutral
+540,Male,49,San Francisco,Silver,15,4.9,False,29,2012.06,Satisfied
+541,Female,44,New York,Gold,13,4.1,False,35,1828.39,Satisfied
+542,Female,60,Los Angeles,Platinum,5,4.4,True,108,1411.67,Neutral
+543,Male,44,Chicago,Silver,17,4.3,True,67,1770.18,Satisfied
+544,Female,29,Houston,Bronze,1,3.0,False,114,647.78,Unsatisfied
+545,Female,42,Seattle,Platinum,20,3.8,True,17,2113.2,Satisfied
+546,Male,42,Seattle,Platinum,17,3.3,True,79,1780.52,Satisfied
+547,Male,27,San Francisco,Gold,16,3.1,True,19,1574.97,Neutral
+548,Female,26,Houston,Bronze,23,2.9,False,71,1853.56,Neutral
+549,Male,20,Miami,Platinum,13,4.2,True,27,1604.56,Satisfied
+550,Female,19,Houston,Bronze,12,2.7,False,56,1268.13,Neutral
+551,Male,23,Los Angeles,Platinum,20,4.8,False,24,2222.39,Satisfied
+552,Female,28,Chicago,Bronze,11,3.7,True,23,1410.01,Neutral
+553,Female,50,San Francisco,Platinum,4,2.7,False,88,1093.15,Neutral
+554,Male,43,Houston,Platinum,12,3.9,False,23,1690.24,Neutral
+555,Male,41,Houston,Silver,22,4.9,True,76,2050.05,Satisfied
+556,Male,46,New York,Gold,8,2.8,False,91,1388.69,Neutral
+557,Female,57,Los Angeles,Bronze,24,3.4,True,104,1864.15,Satisfied
+558,Male,29,Seattle,Gold,23,4.2,False,10,2146.03,Satisfied
+559,Female,24,New York,Bronze,1,3.1,False,104,752.29,Unsatisfied
+560,Female,46,Los Angeles,Bronze,18,3.5,False,113,1695.38,Neutral
+561,Female,51,Houston,Bronze,15,3.5,True,85,1602.89,Neutral
+562,Female,27,Los Angeles,Silver,14,4.8,True,25,1733.08,Satisfied
+563,Female,63,Miami,Platinum,2,4.1,False,35,1430.7,Neutral
+564,Male,46,San Francisco,Platinum,18,4.7,True,11,2186.98,Satisfied
+565,Male,29,New York,Silver,24,2.7,False,22,1973.26,Neutral
+566,Female,42,San Francisco,Bronze,9,3.1,True,6,1271.08,Neutral
+567,Male,34,Miami,Bronze,24,3.3,True,49,1972.23,Satisfied
+568,Female,50,New York,Platinum,20,2.7,True,17,1896.39,Neutral
+569,Female,63,Los Angeles,Gold,13,3.0,False,36,1671.32,Neutral
+570,Female,41,San Francisco,Platinum,3,3.4,True,25,1182.19,Neutral
+571,Male,39,Miami,Bronze,9,5.0,True,13,1589.41,Satisfied
+572,Male,39,Seattle,Silver,13,3.3,False,118,1429.47,Neutral
+573,Female,45,Miami,Bronze,24,4.1,False,51,2223.61,Satisfied
+574,Male,57,Seattle,Bronze,16,4.1,True,27,1904.35,Satisfied
+575,Male,51,Miami,Bronze,11,2.9,False,58,1361.31,Neutral
+576,Female,49,New York,Bronze,23,2.8,True,117,1765.39,Neutral
+577,Female,53,Houston,Platinum,2,4.7,True,71,1375.78,Neutral
+578,Male,43,Houston,Silver,15,2.9,True,51,1505.02,Neutral
+579,Female,61,New York,Silver,5,3.9,True,98,1224.33,Neutral
+580,Female,36,Seattle,Silver,6,3.6,False,109,1116.72,Neutral
+581,Male,50,Chicago,Silver,24,3.8,False,72,2163.26,Satisfied
+582,Male,47,Chicago,Gold,6,4.5,True,75,1413.97,Neutral
+583,Male,64,Houston,Silver,13,4.6,True,97,1642.62,Neutral
+584,Male,62,Chicago,Gold,2,3.8,False,84,1193.8,Neutral
+585,Female,54,Houston,Bronze,4,3.8,False,90,1349.17,Neutral
+586,Female,28,San Francisco,Bronze,4,4.5,False,118,1242.65,Neutral
+587,Male,20,Miami,Gold,19,4.7,False,60,2081.46,Satisfied
+588,Male,24,Houston,Silver,19,4.5,False,81,1820.34,Satisfied
+589,Female,38,New York,Bronze,2,2.6,False,111,722.08,Unsatisfied
+590,Female,31,Seattle,Platinum,15,4.7,True,90,1769.88,Satisfied
+591,Female,35,Chicago,Silver,9,3.7,False,85,1363.61,Neutral
+592,Female,30,Los Angeles,Bronze,10,4.8,False,25,1553.2,Neutral
+593,Female,44,Seattle,Platinum,14,4.6,False,115,1798.95,Satisfied
+594,Male,33,New York,Silver,7,2.9,False,51,1192.62,Neutral
+595,Female,33,New York,Gold,15,4.1,False,13,1979.17,Satisfied
+596,Male,53,Los Angeles,Silver,22,3.2,False,73,1947.97,Neutral
+597,Female,59,Miami,Silver,19,3.3,True,27,1917.41,Neutral
+598,Male,24,Miami,Gold,6,3.4,True,56,1064.43,Neutral
+599,Female,34,Seattle,Gold,18,5.0,True,9,1949.64,Satisfied
+600,Male,52,Houston,Bronze,13,3.2,False,69,1497.34,Neutral
+601,Female,63,New York,Gold,18,2.6,False,113,1836.14,Neutral
+602,Male,30,Miami,Silver,6,4.2,True,28,1164.29,Neutral
+603,Male,29,Chicago,Bronze,17,4.6,False,6,1932.14,Satisfied
+604,Male,26,New York,Gold,10,3.4,True,38,1360.86,Neutral
+605,Female,64,Los Angeles,Platinum,13,3.6,False,99,1822.96,Neutral
+606,Female,57,Los Angeles,Silver,18,4.0,False,101,1946.99,Neutral
+607,Female,40,San Francisco,Platinum,13,2.5,True,94,1310.34,Neutral
+608,Female,39,Miami,Silver,14,3.2,False,65,1607.69,Neutral
+609,Male,32,Seattle,Silver,7,4.3,True,91,1337.12,Neutral
+610,Male,45,New York,Platinum,21,3.3,False,96,2086.3,Satisfied
+611,Male,27,Los Angeles,Bronze,18,4.4,True,99,1554.53,Neutral
+612,Female,43,Chicago,Gold,21,4.6,True,9,2220.83,Satisfied
+613,Female,40,New York,Platinum,12,4.3,True,99,1604.23,Neutral
+614,Male,21,Houston,Silver,22,3.7,False,96,1850.85,Satisfied
+615,Female,23,Los Angeles,Gold,13,4.8,True,67,1716.09,Neutral
+616,Male,27,San Francisco,Bronze,8,3.3,True,111,1140.15,Neutral
+617,Female,20,New York,Bronze,12,5.0,True,40,1537.37,Neutral
+618,Female,59,Miami,Silver,4,3.7,True,34,1314.63,Unsatisfied
+619,Male,18,New York,Gold,12,3.1,True,88,1199.66,Neutral
+620,Male,43,New York,Platinum,23,4.5,True,42,2241.47,Satisfied
+621,Male,53,New York,Gold,21,5.0,True,20,2249.11,Satisfied
+622,Male,60,Seattle,Bronze,10,4.1,True,70,1485.33,Neutral
+623,Female,44,Houston,Silver,4,3.3,False,119,929.81,Neutral
+624,Female,54,Miami,Gold,23,4.7,True,66,2275.03,Satisfied
+625,Male,33,San Francisco,Gold,24,4.7,False,42,2330.72,Satisfied
+626,Female,24,San Francisco,Bronze,1,3.8,False,29,1005.12,Neutral
+627,Male,35,Los Angeles,Bronze,13,2.6,True,99,1219.0,Neutral
+628,Female,26,Chicago,Platinum,18,2.7,False,76,1702.04,Neutral
+629,Female,61,San Francisco,Platinum,4,4.6,True,58,1411.08,Neutral
+630,Male,35,Houston,Gold,7,3.3,False,117,1298.99,Neutral
+631,Female,41,Seattle,Silver,3,3.7,True,98,1075.25,Neutral
+632,Male,32,San Francisco,Bronze,20,4.7,False,43,2102.01,Satisfied
+633,Male,55,Houston,Platinum,18,5.0,True,91,2106.69,Satisfied
+634,Male,34,Seattle,Silver,8,3.4,False,23,1334.59,Neutral
+635,Male,46,Houston,Bronze,3,2.6,True,32,901.12,Unsatisfied
+636,Female,21,New York,Bronze,6,4.0,False,12,1261.87,Neutral
+637,Female,35,Chicago,Gold,23,4.0,True,55,2044.18,Satisfied
+638,Female,44,San Francisco,Gold,2,3.1,False,106,1056.85,Unsatisfied
+639,Male,49,Miami,Gold,17,2.8,False,53,1791.81,Neutral
+640,Male,32,San Francisco,Platinum,8,3.5,False,78,1408.73,Neutral
+641,Male,30,Los Angeles,Bronze,7,3.1,True,35,1093.87,Neutral
+642,Male,35,New York,Platinum,4,3.0,False,116,1115.39,Neutral
+643,Male,48,Seattle,Gold,16,4.3,True,84,1906.07,Satisfied
+644,Female,62,San Francisco,Silver,14,3.0,True,49,1683.2,Neutral
+645,Male,54,Houston,Gold,9,2.5,True,3,1403.04,Neutral
+646,Female,34,Miami,Silver,5,3.4,False,4,1223.27,Neutral
+647,Female,56,Miami,Gold,9,2.7,False,10,1519.99,Neutral
+648,Female,39,Chicago,Gold,18,4.0,True,31,1897.27,Satisfied
+649,Female,58,New York,Bronze,7,3.0,False,61,1325.68,Neutral
+650,Female,37,Seattle,Silver,20,4.8,False,75,2083.91,Satisfied
+651,Male,31,Seattle,Platinum,12,3.4,True,62,1516.8,Neutral
+652,Male,53,Los Angeles,Gold,22,3.0,True,106,1809.84,Neutral
+653,Male,47,Los Angeles,Gold,23,4.1,False,61,2262.72,Satisfied
+654,Female,56,New York,Gold,20,3.2,True,22,1973.92,Neutral
+655,Female,46,San Francisco,Silver,3,4.0,False,32,1391.32,Neutral
+656,Male,41,Miami,Bronze,6,3.3,True,28,1175.6,Neutral
+657,Male,48,Houston,Bronze,11,4.7,False,39,1677.58,Neutral
+658,Male,33,New York,Platinum,20,4.2,True,105,1877.46,Satisfied
+659,Male,39,San Francisco,Platinum,8,2.8,True,87,1169.36,Neutral
+660,Male,47,Miami,Silver,11,3.1,True,12,1439.76,Neutral
+661,Female,54,New York,Bronze,9,3.9,True,96,1443.24,Neutral
+662,Male,29,Miami,Platinum,2,4.9,False,58,1310.42,Satisfied
+663,Male,27,Houston,Gold,13,4.1,True,47,1618.63,Neutral
+664,Female,20,Miami,Silver,24,4.9,False,107,2239.48,Satisfied
+665,Female,64,Miami,Bronze,20,3.8,False,22,2061.93,Neutral
+666,Female,41,San Francisco,Bronze,23,3.0,True,10,1903.16,Neutral
+667,Male,44,Houston,Silver,13,2.7,False,53,1406.59,Neutral
+668,Female,45,Seattle,Platinum,9,5.0,True,26,1588.77,Satisfied
+669,Male,19,Seattle,Gold,1,4.7,False,98,987.27,Neutral
+670,Male,41,Chicago,Gold,11,3.1,True,36,1535.44,Neutral
+671,Male,22,Seattle,Gold,23,4.3,False,61,2046.41,Satisfied
+672,Male,39,Miami,Gold,8,3.7,False,41,1395.73,Neutral
+673,Female,42,Houston,Bronze,15,2.8,True,13,1486.49,Neutral
+674,Female,56,Seattle,Silver,2,3.3,True,99,1030.04,Neutral
+675,Male,61,Seattle,Silver,19,3.0,True,102,1711.12,Neutral
+676,Female,27,San Francisco,Silver,2,3.5,False,63,1063.95,Neutral
+677,Male,43,Seattle,Silver,3,4.7,False,71,1354.03,Neutral
+678,Male,37,Miami,Gold,2,2.6,False,22,928.01,Unsatisfied
+679,Female,53,Houston,Platinum,12,4.4,True,51,1753.58,Neutral
+680,Female,45,Los Angeles,Bronze,12,4.4,False,39,1590.39,Neutral
+681,Female,20,New York,Platinum,21,3.7,True,53,1975.07,Neutral
+682,Male,40,New York,Bronze,11,4.6,False,39,1712.69,Neutral
+683,Male,55,Chicago,Silver,21,3.9,True,104,2067.37,Satisfied
+684,Male,59,Los Angeles,Silver,11,3.4,True,68,1406.18,Neutral
+685,Female,36,New York,Platinum,4,4.6,True,42,1404.71,Neutral
+686,Female,41,Chicago,Platinum,13,4.1,False,119,1689.63,Neutral
+687,Female,52,Miami,Platinum,6,2.7,True,104,1204.23,Neutral
+688,Female,19,Miami,Gold,15,3.2,False,45,1552.8,Neutral
+689,Female,29,San Francisco,Silver,21,4.1,False,111,1905.45,Neutral
+690,Female,42,Seattle,Silver,22,5.0,True,18,2184.03,Satisfied
+691,Male,30,Houston,Bronze,11,3.7,True,43,1372.21,Neutral
+692,Male,50,Los Angeles,Platinum,9,2.8,False,74,1461.43,Neutral
+693,Female,39,Miami,Gold,15,3.5,True,97,1592.92,Neutral
+694,Female,44,San Francisco,Silver,11,3.3,False,24,1585.0,Neutral
+695,Female,22,New York,Platinum,20,3.8,True,50,1898.54,Satisfied
+696,Female,40,Los Angeles,Gold,5,4.7,True,4,1434.88,Neutral
+697,Female,54,San Francisco,Gold,15,3.7,True,13,1982.19,Neutral
+698,Male,20,Houston,Bronze,10,3.8,True,97,1242.73,Neutral
+699,Female,28,Chicago,Bronze,11,3.2,True,32,1314.45,Neutral
+700,Male,57,Houston,Gold,4,3.7,False,9,1432.21,Neutral
+701,Male,32,San Francisco,Platinum,13,5.0,False,98,1806.57,Satisfied
+702,Male,47,Miami,Platinum,19,2.6,True,63,1679.27,Neutral
+703,Male,34,Seattle,Platinum,13,4.0,True,55,1653.15,Neutral
+704,Female,37,Houston,Bronze,5,3.8,True,82,999.02,Unsatisfied
+705,Male,44,Chicago,Silver,17,4.5,True,84,1816.38,Satisfied
+706,Male,55,Seattle,Bronze,22,2.9,False,64,1904.71,Neutral
+707,Female,21,Houston,Platinum,21,4.4,False,60,2035.45,Satisfied
+708,Female,23,Seattle,Bronze,23,4.3,True,53,2054.6,Satisfied
+709,Female,24,Houston,Bronze,18,5.0,False,50,1813.79,Neutral
+710,Female,46,San Francisco,Silver,6,3.0,False,117,1116.39,Neutral
+711,Male,47,New York,Platinum,5,3.1,False,78,1197.79,Neutral
+712,Male,44,Seattle,Gold,6,5.0,True,74,1469.33,Neutral
+713,Male,22,Miami,Bronze,2,2.9,False,58,851.98,Unsatisfied
+714,Female,62,Los Angeles,Platinum,17,4.4,True,16,2083.26,Satisfied
+715,Male,54,Miami,Platinum,24,4.7,True,27,2385.16,Satisfied
+716,Male,32,San Francisco,Gold,17,3.1,False,95,1765.49,Neutral
+717,Female,28,San Francisco,Bronze,20,4.9,False,116,1917.01,Satisfied
+718,Female,26,Houston,Silver,5,4.6,True,36,1305.69,Neutral
+719,Male,39,Seattle,Bronze,3,5.0,True,27,1124.71,Neutral
+720,Male,41,Miami,Silver,5,3.0,True,48,1081.44,Unsatisfied
+721,Male,27,Chicago,Bronze,17,4.9,False,99,1799.3,Satisfied
+722,Male,22,Los Angeles,Gold,14,4.4,False,39,1745.94,Satisfied
+723,Male,62,Chicago,Silver,20,2.8,True,24,1858.79,Neutral
+724,Female,55,San Francisco,Bronze,23,3.0,True,20,1943.08,Neutral
+725,Female,43,San Francisco,Bronze,23,3.3,False,30,2067.84,Satisfied
+726,Female,57,Seattle,Silver,23,4.6,True,9,2265.84,Satisfied
+727,Female,34,Los Angeles,Bronze,1,2.5,True,106,620.64,Unsatisfied
+728,Female,59,Houston,Bronze,10,2.9,True,103,1292.73,Neutral
+729,Male,63,Chicago,Bronze,21,3.4,True,94,1883.13,Neutral
+730,Female,20,Miami,Platinum,10,3.3,True,111,1254.59,Neutral
+731,Female,62,Los Angeles,Silver,1,2.9,True,83,840.85,Unsatisfied
+732,Female,36,Miami,Silver,18,3.3,False,68,1748.47,Neutral
+733,Male,26,Los Angeles,Bronze,15,2.9,False,52,1438.09,Neutral
+734,Male,38,Chicago,Platinum,9,4.4,True,80,1411.76,Neutral
+735,Male,33,Los Angeles,Platinum,14,4.3,True,75,1711.52,Neutral
+736,Female,64,Chicago,Silver,24,3.3,True,29,2050.38,Satisfied
+737,Male,48,Los Angeles,Platinum,20,2.5,True,35,1872.13,Neutral
+738,Male,18,Chicago,Silver,22,4.8,False,22,2210.83,Satisfied
+739,Female,59,New York,Gold,18,3.4,False,42,2056.84,Neutral
+740,Female,21,Houston,Gold,5,2.7,True,30,978.57,Unsatisfied
+741,Female,54,Houston,Platinum,14,3.5,False,119,1685.91,Neutral
+742,Male,40,Houston,Bronze,16,3.9,True,60,1660.05,Neutral
+743,Female,18,Miami,Silver,22,3.0,False,6,1870.26,Neutral
+744,Female,23,Chicago,Silver,8,4.1,True,60,1335.27,Neutral
+745,Male,37,New York,Silver,23,4.3,False,96,2232.37,Satisfied
+746,Female,33,Seattle,Silver,5,2.6,True,73,836.26,Neutral
+747,Male,62,Miami,Silver,4,3.0,True,104,1087.57,Unsatisfied
+748,Female,51,Houston,Gold,22,3.2,False,57,2026.58,Neutral
+749,Male,41,Chicago,Silver,22,4.4,True,25,2107.79,Satisfied
+750,Female,55,Chicago,Silver,22,4.6,True,56,2096.62,Satisfied
+751,Male,21,Los Angeles,Bronze,4,3.1,True,9,1075.07,Neutral
+752,Female,40,Seattle,Bronze,15,2.5,True,80,1320.57,Neutral
+753,Male,42,Seattle,Gold,18,3.3,False,102,1725.46,Neutral
+754,Male,30,Seattle,Platinum,1,2.9,False,99,851.67,Unsatisfied
+755,Male,51,New York,Silver,6,2.7,False,39,1168.19,Neutral
+756,Male,47,New York,Silver,19,3.8,False,105,1819.46,Neutral
+757,Female,26,Seattle,Silver,14,2.6,False,7,1462.09,Neutral
+758,Male,57,Seattle,Platinum,16,4.4,False,73,2070.28,Satisfied
+759,Male,21,San Francisco,Platinum,11,4.6,False,55,1527.51,Satisfied
+760,Male,18,San Francisco,Platinum,18,3.9,True,59,1801.59,Neutral
+761,Male,27,New York,Silver,4,3.6,False,107,977.85,Unsatisfied
+762,Male,23,Chicago,Gold,13,3.2,False,11,1677.91,Neutral
+763,Male,59,San Francisco,Silver,22,4.1,False,67,2222.22,Satisfied
+764,Male,38,New York,Silver,9,2.9,False,28,1211.08,Neutral
+765,Male,52,Los Angeles,Gold,11,4.4,False,91,1649.22,Neutral
+766,Male,45,Los Angeles,Bronze,13,4.7,True,17,1734.57,Satisfied
+767,Female,59,San Francisco,Platinum,5,4.1,True,114,1383.19,Neutral
+768,Female,60,Los Angeles,Gold,7,3.6,True,104,1314.48,Neutral
+769,Male,54,Miami,Bronze,7,2.8,True,93,1057.2,Unsatisfied
+770,Male,40,Los Angeles,Bronze,5,3.9,True,92,1096.62,Neutral
+771,Female,39,Houston,Gold,13,3.8,True,60,1510.32,Neutral
+772,Male,36,New York,Platinum,23,3.0,True,110,1978.63,Neutral
+773,Female,36,Miami,Platinum,3,3.6,False,11,1248.14,Neutral
+774,Female,19,Miami,Platinum,14,4.3,False,119,1686.63,Satisfied
+775,Female,30,Los Angeles,Platinum,8,3.4,True,18,1288.4,Neutral
+776,Male,29,Los Angeles,Gold,2,3.9,True,87,1052.72,Neutral
+777,Female,42,Chicago,Gold,20,5.0,False,114,2027.86,Satisfied
+778,Female,25,Seattle,Gold,2,3.6,False,13,1088.88,Neutral
+779,Male,36,Chicago,Gold,22,4.3,True,110,1984.18,Satisfied
+780,Male,18,Miami,Silver,4,3.1,False,72,907.39,Neutral
+781,Male,39,Houston,Bronze,5,4.5,False,76,1334.07,Neutral
+782,Male,42,San Francisco,Silver,6,3.5,False,89,1314.12,Neutral
+783,Female,48,Houston,Silver,1,2.6,False,36,885.66,Unsatisfied
+784,Female,50,New York,Platinum,17,3.3,False,42,1939.28,Neutral
+785,Male,20,New York,Silver,22,3.3,True,118,1715.06,Neutral
+786,Female,34,Seattle,Platinum,18,4.9,False,40,2097.09,Satisfied
+787,Male,19,Seattle,Silver,5,3.2,False,80,1009.52,Neutral
+788,Male,64,San Francisco,Gold,17,2.6,True,23,1733.22,Neutral
+789,Female,30,Los Angeles,Silver,12,3.2,True,84,1287.62,Neutral
+790,Female,51,Houston,Silver,8,2.7,True,97,1223.63,Neutral
+791,Female,47,Houston,Platinum,13,3.2,True,70,1647.24,Neutral
+792,Female,47,Seattle,Bronze,13,3.2,True,78,1390.45,Neutral
+793,Male,43,Houston,Bronze,15,4.2,False,49,1620.1,Neutral
+794,Male,53,Seattle,Bronze,22,3.9,True,36,2115.72,Satisfied
+795,Female,57,Miami,Bronze,5,4.8,False,61,1496.1,Neutral
+796,Male,54,Chicago,Platinum,18,4.3,True,28,2079.0,Satisfied
+797,Female,64,Houston,Gold,9,2.7,False,24,1450.37,Neutral
+798,Male,45,San Francisco,Platinum,2,2.7,False,94,999.49,Unsatisfied
+799,Female,50,New York,Platinum,3,4.1,True,110,1243.42,Neutral
+800,Male,31,Miami,Silver,1,2.6,True,63,750.73,Unsatisfied
+801,Female,64,Los Angeles,Gold,12,4.2,False,25,1800.26,Satisfied
+802,Female,59,San Francisco,Bronze,11,4.5,True,80,1601.92,Neutral
+803,Female,62,New York,Platinum,9,4.0,False,23,1729.49,Neutral
+804,Female,44,Chicago,Silver,19,3.3,True,96,1592.14,Neutral
+805,Female,50,Seattle,Bronze,15,2.9,False,36,1611.72,Neutral
+806,Female,49,San Francisco,Gold,14,4.7,True,39,1873.75,Satisfied
+807,Male,54,Chicago,Bronze,9,3.8,True,101,1368.29,Neutral
+808,Female,63,Chicago,Silver,18,4.2,False,64,1989.07,Satisfied
+809,Male,42,New York,Silver,14,3.0,False,67,1632.1,Neutral
+810,Male,37,New York,Platinum,6,4.0,True,3,1407.73,Neutral
+811,Female,36,Houston,Bronze,6,3.3,False,87,1131.88,Neutral
+812,Female,20,Los Angeles,Gold,13,3.6,True,44,1498.32,Neutral
+813,Female,28,Los Angeles,Platinum,16,4.6,True,42,1847.39,Satisfied
+814,Female,39,Houston,Gold,21,3.2,True,38,1993.65,Satisfied
+815,Female,63,New York,Silver,22,2.7,False,44,2013.01,Satisfied
+816,Female,46,Los Angeles,Gold,15,3.2,True,24,1682.5,Neutral
+817,Male,33,Chicago,Platinum,4,4.0,False,75,1256.32,Neutral
+818,Male,21,Chicago,Silver,6,4.6,False,22,1450.87,Satisfied
+819,Male,58,Seattle,Platinum,19,4.8,True,90,2069.62,Satisfied
+820,Female,54,San Francisco,Bronze,1,3.4,False,7,1119.25,Unsatisfied
+821,Male,19,Miami,Gold,18,4.4,False,75,1856.71,Satisfied
+822,Female,55,New York,Platinum,1,3.7,True,83,1159.75,Neutral
+823,Male,25,Seattle,Platinum,20,4.2,False,118,1962.97,Satisfied
+824,Female,22,Chicago,Silver,12,3.9,False,119,1316.13,Neutral
+825,Male,64,Seattle,Silver,24,2.7,False,29,2128.07,Neutral
+826,Female,41,San Francisco,Silver,3,3.0,False,109,907.89,Unsatisfied
+827,Male,38,Houston,Gold,13,4.7,False,51,1873.64,Satisfied
+828,Female,39,Seattle,Bronze,2,3.6,True,88,846.73,Neutral
+829,Male,44,Houston,Gold,23,3.2,False,9,2164.3,Neutral
+830,Male,56,San Francisco,Platinum,1,3.9,True,48,1315.43,Neutral
+831,Female,43,New York,Platinum,12,3.9,False,68,1659.45,Neutral
+832,Female,55,San Francisco,Silver,19,3.7,False,98,1843.93,Neutral
+833,Female,18,San Francisco,Silver,19,3.9,True,95,1700.94,Neutral
+834,Female,47,Los Angeles,Bronze,9,3.7,False,47,1335.33,Neutral
+835,Female,39,New York,Platinum,19,4.7,True,89,1970.44,Satisfied
+836,Female,39,San Francisco,Silver,19,2.8,False,76,1649.35,Neutral
+837,Female,27,San Francisco,Bronze,24,4.7,True,2,2170.09,Satisfied
+838,Female,42,Los Angeles,Gold,5,4.8,False,88,1443.13,Neutral
+839,Male,19,New York,Bronze,9,4.1,True,69,1237.85,Neutral
+840,Male,32,Miami,Gold,20,4.2,False,32,2047.6,Satisfied
+841,Male,28,Seattle,Platinum,19,4.7,False,54,2076.09,Satisfied
+842,Female,25,Chicago,Platinum,7,4.5,False,92,1422.04,Satisfied
+843,Female,43,San Francisco,Gold,5,4.7,False,20,1501.72,Neutral
+844,Male,32,Seattle,Silver,8,4.9,False,95,1400.43,Neutral
+845,Male,42,Los Angeles,Silver,10,2.7,False,5,1504.46,Neutral
+846,Male,40,Chicago,Gold,6,3.3,False,107,1093.38,Neutral
+847,Female,20,New York,Bronze,14,4.4,True,107,1461.4,Neutral
+848,Male,50,Houston,Bronze,10,3.0,True,7,1379.63,Neutral
+849,Male,27,New York,Bronze,14,2.9,True,1,1470.96,Neutral
+850,Male,50,Chicago,Bronze,4,4.7,False,72,1350.47,Neutral
+851,Female,56,Seattle,Platinum,11,4.2,False,37,1977.98,Neutral
+852,Male,24,Miami,Gold,6,3.4,True,46,1140.81,Neutral
+853,Female,28,Miami,Platinum,13,3.6,False,101,1587.25,Neutral
+854,Male,50,Houston,Silver,18,2.6,True,64,1655.17,Neutral
+855,Male,52,Miami,Silver,14,4.8,False,97,1834.44,Satisfied
+856,Male,57,Chicago,Gold,5,3.8,True,72,1280.56,Neutral
+857,Female,48,Seattle,Bronze,2,4.3,True,113,1005.05,Neutral
+858,Female,45,Los Angeles,Bronze,13,3.2,True,23,1511.43,Neutral
+859,Male,44,Miami,Platinum,18,4.5,False,66,2180.46,Satisfied
+860,Female,41,Houston,Gold,6,4.8,False,113,1463.49,Neutral
+861,Female,33,Chicago,Platinum,21,3.1,True,4,1903.27,Satisfied
+862,Male,25,Houston,Gold,9,4.9,False,18,1683.28,Satisfied
+863,Female,52,San Francisco,Gold,5,3.0,True,22,1169.73,Neutral
+864,Male,26,Miami,Platinum,13,2.6,True,85,1404.04,Neutral
+865,Male,19,Houston,Gold,8,3.5,False,111,1153.32,Neutral
+866,Female,24,Houston,Platinum,20,3.0,False,108,1662.74,Neutral
+867,Male,62,New York,Silver,21,2.6,False,7,2001.95,Neutral
+868,Male,18,Miami,Gold,24,2.7,False,57,1899.14,Neutral
+869,Female,25,Miami,Gold,16,3.6,True,67,1584.88,Neutral
+870,Female,62,San Francisco,Bronze,15,2.9,True,2,1716.42,Neutral
+871,Female,36,Miami,Gold,2,3.6,False,116,1020.0,Neutral
+872,Female,18,New York,Platinum,2,2.8,True,103,787.87,Unsatisfied
+873,Female,58,New York,Silver,7,2.9,True,18,1260.68,Neutral
+874,Female,60,Houston,Gold,20,3.2,False,57,2039.92,Neutral
+875,Female,26,Miami,Silver,22,2.7,False,25,1880.08,Neutral
+876,Male,30,Seattle,Bronze,16,2.8,False,66,1558.11,Neutral
+877,Male,57,San Francisco,Bronze,3,4.9,True,90,1295.54,Neutral
+878,Male,41,Seattle,Platinum,3,2.6,True,94,1034.19,Unsatisfied
+879,Male,46,San Francisco,Silver,22,3.6,True,49,1859.74,Neutral
+880,Male,51,San Francisco,Bronze,13,4.8,False,68,1766.33,Satisfied
+881,Male,43,Miami,Gold,7,4.7,False,26,1563.88,Satisfied
+882,Female,31,Chicago,Gold,3,3.5,True,51,1032.73,Neutral
+883,Male,25,San Francisco,Platinum,15,2.7,True,112,1391.46,Neutral
+884,Female,48,New York,Gold,13,4.4,True,48,1807.67,Neutral
+885,Female,38,Houston,Gold,16,2.5,True,115,1353.6,Neutral
+886,Male,23,Houston,Bronze,8,4.5,False,38,1355.13,Neutral
+887,Female,25,Los Angeles,Platinum,17,2.8,False,12,1837.44,Neutral
+888,Female,41,Miami,Silver,2,2.7,True,31,896.12,Unsatisfied
+889,Female,61,Seattle,Gold,12,2.7,False,93,1487.35,Neutral
+890,Male,52,Seattle,Bronze,6,2.6,True,114,1046.96,Unsatisfied
+891,Female,23,Chicago,Silver,17,3.6,True,28,1636.89,Satisfied
+892,Male,63,Seattle,Bronze,8,3.0,True,52,1350.47,Neutral
+893,Female,38,Chicago,Gold,22,4.7,False,110,2225.81,Satisfied
+894,Male,21,Chicago,Bronze,11,4.5,True,34,1448.55,Neutral
+895,Female,29,Miami,Platinum,6,3.3,False,99,1126.26,Neutral
+896,Male,38,Houston,Bronze,6,3.8,True,2,1252.61,Neutral
+897,Male,59,Los Angeles,Platinum,16,4.6,True,96,1976.18,Satisfied
+898,Male,44,San Francisco,Platinum,17,4.6,False,66,2077.5,Satisfied
+899,Male,61,Los Angeles,Platinum,14,4.0,False,68,1838.55,Neutral
+900,Male,49,Miami,Bronze,23,3.1,False,85,1787.09,Satisfied
+901,Male,36,Los Angeles,Silver,7,3.3,False,91,1169.71,Unsatisfied
+902,Female,60,Chicago,Bronze,2,4.0,False,20,1250.24,Neutral
+903,Male,37,New York,Bronze,9,3.7,True,65,1286.87,Neutral
+904,Female,54,Los Angeles,Platinum,8,2.6,True,58,1299.12,Unsatisfied
+905,Male,63,Miami,Bronze,11,4.0,True,8,1633.82,Neutral
+906,Female,63,Houston,Platinum,10,4.0,True,107,1612.0,Neutral
+907,Male,32,Houston,Gold,19,3.9,True,72,1781.27,Satisfied
+908,Female,57,San Francisco,Gold,20,3.1,False,98,1875.21,Neutral
+909,Female,50,Seattle,Silver,16,3.4,False,24,1867.29,Neutral
+910,Male,33,Seattle,Silver,15,2.7,False,63,1432.03,Neutral
+911,Male,31,Los Angeles,Gold,11,3.5,True,116,1210.12,Neutral
+912,Male,64,Chicago,Silver,6,2.5,False,105,1167.95,Neutral
+913,Female,52,New York,Silver,24,3.5,True,77,1921.72,Satisfied
+914,Female,37,Los Angeles,Gold,20,4.2,False,118,1967.29,Satisfied
+915,Male,60,Los Angeles,Platinum,18,3.8,False,35,2086.84,Satisfied
+916,Female,43,Miami,Bronze,18,2.5,False,111,1383.32,Neutral
+917,Male,58,New York,Gold,2,2.6,False,37,1095.45,Neutral
+918,Female,20,San Francisco,Gold,13,2.7,True,25,1333.43,Neutral
+919,Male,34,San Francisco,Gold,2,3.9,False,4,1351.19,Neutral
+920,Female,35,Los Angeles,Gold,6,3.5,True,16,1179.63,Neutral
+921,Female,46,San Francisco,Bronze,22,3.1,False,19,1947.35,Neutral
+922,Male,43,Seattle,Platinum,19,3.0,False,10,1923.39,Satisfied
+923,Male,20,Chicago,Silver,6,3.7,True,41,1171.64,Neutral
+924,Female,35,Chicago,Platinum,3,3.4,False,70,1142.01,Neutral
+925,Male,49,Los Angeles,Bronze,17,3.6,False,50,1822.87,Neutral
+926,Male,58,New York,Gold,15,3.9,False,90,1814.03,Satisfied
+927,Female,40,Houston,Silver,10,4.8,True,99,1579.74,Satisfied
+928,Male,63,Chicago,Silver,17,3.4,False,78,1847.96,Neutral
+929,Male,41,Houston,Platinum,7,4.0,True,17,1460.65,Neutral
+930,Male,54,Los Angeles,Platinum,16,5.0,True,29,2120.17,Satisfied
+931,Male,39,San Francisco,Bronze,23,4.9,True,56,2046.26,Satisfied
+932,Female,60,San Francisco,Bronze,13,3.7,True,68,1617.37,Neutral
+933,Male,63,Houston,Platinum,23,5.0,False,107,2445.71,Satisfied
+934,Female,36,Miami,Bronze,15,3.7,True,44,1489.61,Satisfied
+935,Male,25,Seattle,Platinum,1,3.6,False,108,1028.41,Neutral
+936,Female,60,New York,Bronze,23,2.8,True,108,1724.47,Neutral
+937,Female,42,Seattle,Bronze,24,3.8,False,46,2080.2,Satisfied
+938,Female,52,Chicago,Silver,6,3.9,False,15,1471.98,Neutral
+939,Male,62,Houston,Silver,13,3.5,True,105,1565.19,Neutral
+940,Male,28,Houston,Gold,2,4.0,False,68,1051.08,Neutral
+941,Male,45,San Francisco,Gold,8,3.6,False,42,1505.33,Neutral
+942,Male,57,Houston,Gold,10,4.3,True,79,1630.25,Neutral
+943,Female,46,New York,Platinum,21,3.5,False,92,1996.06,Satisfied
+944,Male,58,Houston,Gold,24,4.7,True,14,2393.3,Satisfied
+945,Male,48,Seattle,Gold,22,4.7,False,36,2316.66,Satisfied
+946,Male,35,Miami,Gold,11,4.9,False,111,1679.35,Satisfied
+947,Female,20,Los Angeles,Bronze,2,3.0,True,22,833.58,Neutral
+948,Male,25,Miami,Silver,10,4.7,False,110,1492.03,Neutral
+949,Female,24,Houston,Silver,8,3.9,False,93,1266.72,Neutral
+950,Male,25,Chicago,Bronze,12,3.6,True,100,1272.7,Neutral
+951,Female,47,Miami,Bronze,4,4.2,False,110,1264.19,Neutral
+952,Female,19,Seattle,Silver,23,3.3,False,88,1842.8,Satisfied
+953,Male,37,New York,Gold,8,4.4,False,65,1371.1,Neutral
+954,Female,48,New York,Platinum,7,3.8,True,112,1331.02,Neutral
+955,Male,43,Chicago,Silver,16,4.6,False,31,1994.78,Satisfied
+956,Male,50,Chicago,Silver,22,4.7,False,26,2424.71,Satisfied
+957,Male,43,New York,Platinum,20,2.8,False,88,1855.06,Neutral
+958,Female,57,Los Angeles,Gold,6,4.4,False,20,1603.13,Neutral
+959,Female,40,Miami,Silver,12,4.4,True,59,1612.74,Neutral
+960,Female,46,Miami,Gold,12,4.4,True,31,1582.97,Neutral
+961,Male,27,Chicago,Gold,4,2.6,False,75,946.64,Neutral
+962,Male,25,Seattle,Platinum,10,4.7,False,63,1615.97,Neutral
+963,Male,58,San Francisco,Silver,16,2.7,False,57,1756.73,Neutral
+964,Female,24,San Francisco,Bronze,20,4.7,True,15,1841.66,Satisfied
+965,Female,44,San Francisco,Silver,1,4.1,True,9,1183.6,Neutral
+966,Male,64,Chicago,Bronze,12,3.2,False,46,1615.07,Neutral
+967,Female,24,Chicago,Gold,14,3.3,True,14,1500.96,Neutral
+968,Male,30,San Francisco,Gold,10,4.5,True,82,1459.35,Neutral
+969,Female,51,Miami,Silver,8,4.5,False,55,1589.77,Neutral
+970,Female,29,San Francisco,Silver,2,4.8,False,96,1183.92,Neutral
+971,Female,32,Chicago,Platinum,17,4.9,True,71,2007.39,Satisfied
+972,Male,59,San Francisco,Bronze,5,4.9,True,58,1543.74,Neutral
+973,Female,54,Los Angeles,Bronze,7,5.0,False,117,1432.58,Neutral
+974,Female,62,New York,Bronze,19,4.5,False,113,2040.99,Satisfied
+975,Male,31,Houston,Silver,15,4.4,False,25,1726.71,Satisfied
+976,Male,56,Houston,Platinum,21,4.0,False,104,2196.7,Satisfied
+977,Female,23,Seattle,Bronze,19,4.7,False,38,1873.18,Satisfied
+978,Male,63,Seattle,Gold,24,4.2,True,34,2286.67,Satisfied
+979,Male,35,Los Angeles,Gold,12,3.8,True,55,1494.06,Neutral
+980,Female,21,Chicago,Bronze,10,2.8,True,85,1097.38,Neutral
+981,Male,30,San Francisco,Platinum,24,4.1,True,5,2247.97,Satisfied
+982,Male,22,Miami,Gold,13,4.2,True,98,1507.18,Neutral
+983,Female,56,New York,Gold,1,2.9,False,102,819.74,Neutral
+984,Female,63,Los Angeles,Silver,7,2.7,True,20,1264.47,Neutral
+985,Male,21,Miami,Silver,16,4.4,True,29,1592.93,Satisfied
+986,Male,55,New York,Bronze,12,3.2,False,112,1484.97,Neutral
+987,Male,50,San Francisco,Bronze,3,2.6,True,94,855.62,Unsatisfied
+988,Female,27,Chicago,Bronze,9,2.9,False,102,1062.09,Unsatisfied
+989,Female,22,San Francisco,Bronze,1,3.3,False,16,889.65,Unsatisfied
+990,Male,53,San Francisco,Bronze,3,2.9,False,14,1045.11,Unsatisfied
+991,Male,63,Los Angeles,Gold,3,3.5,False,114,1231.6,Neutral
+992,Female,57,Los Angeles,Bronze,20,3.6,False,46,2007.36,Neutral
+993,Female,47,Los Angeles,Gold,8,2.7,True,56,1281.0,Neutral
+994,Male,32,Los Angeles,Platinum,19,4.7,True,78,2133.22,Satisfied
+995,Female,22,Miami,Silver,22,3.0,False,41,1877.02,Neutral
+996,Male,28,Houston,Platinum,21,2.6,False,18,1916.23,Satisfied
+997,Male,52,Chicago,Platinum,21,2.6,True,81,1863.55,Neutral
+998,Female,37,Houston,Gold,23,3.0,False,71,1996.52,Neutral
+999,Male,56,Seattle,Silver,1,4.8,True,65,1203.81,Neutral
+1000,Female,21,San Francisco,Bronze,17,3.4,True,39,1555.57,Neutral
+1001,Female,61,Chicago,Gold,11,4.5,False,18,1867.44,Neutral
+1002,Male,63,Houston,Silver,4,4.2,True,67,1453.89,Neutral
+1003,Male,43,New York,Platinum,12,3.9,True,66,1642.92,Neutral
+1004,Female,62,Chicago,Bronze,6,5.0,False,2,1672.78,Satisfied
+1005,Female,54,Houston,Bronze,3,2.6,False,10,1060.32,Unsatisfied
+1006,Male,32,Chicago,Platinum,14,4.7,False,17,1945.84,Satisfied
+1007,Male,21,Miami,Platinum,23,4.9,False,79,2260.45,Satisfied
+1008,Female,59,New York,Gold,17,3.7,True,20,1977.54,Satisfied
+1009,Male,33,Chicago,Silver,10,3.3,True,27,1324.46,Neutral
+1010,Male,21,Los Angeles,Bronze,5,2.5,True,75,833.45,Unsatisfied
+1011,Male,30,Seattle,Platinum,23,3.2,False,66,2117.19,Satisfied
+1012,Female,46,New York,Silver,19,4.4,True,47,1961.98,Satisfied
+1013,Female,60,New York,Bronze,21,4.5,True,49,2144.04,Satisfied
+1014,Female,53,Chicago,Platinum,18,4.3,True,60,2055.82,Satisfied
+1015,Male,52,Chicago,Bronze,10,4.9,True,24,1601.75,Neutral
+1016,Male,35,San Francisco,Platinum,1,3.3,False,87,976.78,Neutral
+1017,Male,61,Chicago,Silver,9,2.5,True,43,1369.28,Neutral
+1018,Female,50,Houston,Bronze,24,3.8,False,94,2062.28,Satisfied
+1019,Male,37,San Francisco,Platinum,22,2.9,False,69,2089.44,Satisfied
+1020,Female,32,Miami,Bronze,15,4.0,True,104,1513.77,Neutral
+1021,Male,52,Miami,Platinum,13,4.2,False,91,1726.15,Satisfied
+1022,Female,34,Houston,Silver,18,4.7,False,77,1966.47,Satisfied
+1023,Female,52,Chicago,Bronze,16,4.2,True,28,1949.84,Neutral
+1024,Female,20,Miami,Bronze,14,4.8,False,6,1703.96,Satisfied
+1025,Female,35,New York,Platinum,10,3.7,False,58,1585.71,Neutral
+1026,Male,48,Chicago,Platinum,11,2.8,False,70,1601.31,Neutral
+1027,Female,32,Seattle,Gold,9,4.6,True,50,1451.26,Neutral
+1028,Female,28,Chicago,Platinum,8,4.1,False,23,1584.43,Neutral
+1029,Male,47,San Francisco,Gold,19,2.9,True,46,1745.58,Neutral
+1030,Male,62,New York,Platinum,20,2.5,False,19,2043.81,Neutral
+1031,Female,49,Los Angeles,Gold,11,2.9,False,34,1431.39,Neutral
+1032,Female,36,New York,Silver,10,3.6,False,84,1486.72,Neutral
+1033,Male,55,Seattle,Bronze,4,4.9,True,38,1326.14,Neutral
+1034,Female,43,San Francisco,Gold,17,3.7,True,92,1699.6,Neutral
+1035,Female,62,Los Angeles,Bronze,18,2.6,False,104,1683.05,Neutral
+1036,Male,59,Chicago,Platinum,23,5.0,False,14,2596.41,Satisfied
+1037,Male,39,Chicago,Gold,2,3.9,False,60,1209.1,Neutral
+1038,Male,41,Seattle,Silver,14,4.3,True,35,1734.6,Neutral
+1039,Female,33,Los Angeles,Platinum,13,3.7,True,1,1638.35,Neutral
+1040,Male,48,Miami,Silver,23,3.5,True,72,1974.58,Neutral
+1041,Male,61,Los Angeles,Gold,3,2.9,True,29,1177.8,Neutral
+1042,Male,27,San Francisco,Silver,24,3.0,False,90,1829.5,Neutral
+1043,Female,33,Seattle,Silver,4,4.3,False,46,1228.93,Neutral
+1044,Male,34,Los Angeles,Bronze,6,2.7,True,2,1188.38,Unsatisfied
+1045,Male,29,San Francisco,Platinum,14,3.0,True,17,1531.32,Neutral
+1046,Male,20,San Francisco,Gold,16,4.2,True,110,1611.21,Neutral
+1047,Female,63,Chicago,Silver,2,4.3,False,65,1262.84,Neutral
+1048,Female,18,Chicago,Gold,3,2.6,False,48,835.11,Unsatisfied
+1049,Male,28,Chicago,Silver,11,3.7,False,79,1398.31,Neutral
+1050,Female,50,Los Angeles,Platinum,6,4.7,True,35,1383.25,Satisfied
+1051,Female,25,Los Angeles,Gold,19,3.3,True,73,1709.47,Neutral
+1052,Female,52,New York,Bronze,23,4.2,False,88,2210.8,Satisfied
+1053,Female,52,Houston,Bronze,22,3.0,False,66,1885.75,Neutral
+1054,Male,26,San Francisco,Gold,12,4.0,True,100,1447.36,Neutral
+1055,Male,18,Los Angeles,Platinum,12,2.6,True,76,1248.61,Neutral
+1056,Male,63,Chicago,Silver,5,4.7,True,90,1443.87,Satisfied
+1057,Female,46,San Francisco,Gold,14,4.1,True,79,1632.27,Neutral
+1058,Male,50,San Francisco,Bronze,20,3.8,True,5,2032.46,Neutral
+1059,Male,45,Miami,Silver,16,3.9,False,46,1769.62,Satisfied
+1060,Female,56,Miami,Gold,18,4.2,True,24,2101.27,Neutral
+1061,Female,36,San Francisco,Silver,10,3.4,False,18,1417.96,Neutral
+1062,Male,25,San Francisco,Platinum,11,3.5,True,33,1447.4,Neutral
+1063,Male,45,Houston,Platinum,23,3.7,False,82,2176.89,Satisfied
+1064,Male,45,New York,Platinum,16,4.7,True,39,1936.39,Satisfied
+1065,Female,36,Chicago,Platinum,24,2.9,True,88,2019.17,Neutral
+1066,Male,39,Miami,Gold,12,3.4,False,58,1563.27,Neutral
+1067,Female,43,Los Angeles,Gold,14,4.0,True,9,1785.38,Neutral
+1068,Female,57,Houston,Platinum,6,2.6,False,70,1369.66,Neutral
+1069,Male,46,New York,Bronze,20,3.4,True,85,1776.5,Neutral
+1070,Male,55,New York,Platinum,4,3.8,True,22,1360.29,Neutral
+1071,Female,53,Chicago,Platinum,15,4.0,False,16,1918.5,Satisfied
+1072,Male,52,Houston,Bronze,1,2.8,False,107,890.14,Neutral
+1073,Female,34,Los Angeles,Platinum,13,3.3,True,20,1446.68,Neutral
+1074,Female,44,Miami,Bronze,3,3.0,False,1,1125.66,Neutral
+1075,Male,51,Chicago,Bronze,2,3.7,True,84,983.52,Neutral
+1076,Male,21,San Francisco,Gold,13,3.1,True,7,1465.67,Neutral
+1077,Female,24,New York,Gold,16,3.7,False,100,1690.26,Satisfied
+1078,Female,24,San Francisco,Bronze,1,4.8,True,17,976.29,Neutral
+1079,Female,39,Miami,Platinum,19,4.3,True,55,2056.5,Satisfied
+1080,Male,42,Miami,Gold,8,4.1,True,51,1381.3,Neutral
+1081,Male,48,San Francisco,Silver,4,4.7,False,115,1292.95,Neutral
+1082,Female,53,San Francisco,Silver,4,2.9,False,16,1160.47,Unsatisfied
+1083,Male,24,New York,Platinum,24,3.6,True,115,1926.96,Neutral
+1084,Female,23,Los Angeles,Bronze,19,4.9,False,1,2020.7,Satisfied
+1085,Male,27,San Francisco,Gold,7,4.1,True,95,1224.42,Neutral
+1086,Male,21,Chicago,Platinum,22,2.7,True,44,1808.64,Neutral
+1087,Female,36,Miami,Bronze,6,3.8,False,90,1110.12,Neutral
+1088,Female,32,Chicago,Bronze,17,3.0,True,69,1544.27,Neutral
+1089,Female,50,Miami,Bronze,4,2.5,True,10,1042.21,Unsatisfied
+1090,Female,56,New York,Silver,22,4.4,True,24,2165.04,Satisfied
+1091,Female,29,Miami,Platinum,23,3.9,False,52,2201.37,Satisfied
+1092,Male,63,Seattle,Silver,1,3.9,True,78,1222.16,Neutral
+1093,Male,64,Miami,Platinum,14,3.1,False,109,1792.5,Satisfied
+1094,Female,39,Houston,Platinum,24,2.9,True,48,1939.7,Neutral
+1095,Male,57,New York,Silver,4,3.1,True,65,1180.92,Neutral
+1096,Female,54,San Francisco,Platinum,24,5.0,True,69,2472.78,Satisfied
+1097,Female,27,San Francisco,Silver,23,3.2,True,111,1673.67,Neutral
+1098,Female,64,Miami,Bronze,24,3.7,False,56,2142.08,Neutral
+1099,Female,59,Seattle,Silver,18,4.0,True,19,1980.91,Satisfied
+1100,Female,63,Los Angeles,Silver,12,4.4,False,92,1687.02,Satisfied
+1101,Male,27,Chicago,Bronze,17,5.0,True,29,1919.45,Satisfied
+1102,Female,23,New York,Platinum,1,4.3,False,64,1182.22,Neutral
+1103,Male,39,New York,Platinum,18,4.3,False,44,2144.76,Satisfied
+1104,Male,43,Miami,Silver,17,3.6,False,19,1820.43,Neutral
+1105,Male,46,Miami,Bronze,21,2.8,True,65,1810.4,Neutral
+1106,Male,25,Chicago,Silver,8,3.8,False,9,1375.13,Neutral
+1107,Female,35,Houston,Gold,19,3.3,True,24,1772.13,Neutral
+1108,Male,37,New York,Bronze,9,4.2,False,36,1400.84,Neutral
+1109,Female,62,San Francisco,Silver,9,2.9,True,14,1423.41,Neutral
+1110,Male,56,Miami,Silver,4,2.6,False,71,1024.51,Neutral
+1111,Female,34,Seattle,Bronze,19,4.5,False,70,1865.27,Satisfied
+1112,Male,64,Seattle,Bronze,16,3.4,False,10,1853.32,Neutral
+1113,Female,21,Houston,Platinum,22,4.3,True,29,2111.49,Satisfied
+1114,Male,56,New York,Silver,10,3.1,True,70,1428.95,Neutral
+1115,Male,61,San Francisco,Gold,8,3.3,True,9,1551.27,Neutral
+1116,Male,58,New York,Silver,19,4.5,True,46,1971.21,Satisfied
+1117,Male,45,Houston,Gold,13,4.2,True,105,1736.05,Neutral
+1118,Female,28,San Francisco,Silver,18,4.9,False,83,1995.88,Satisfied
+1119,Female,56,Miami,Bronze,4,3.3,False,95,1155.64,Neutral
+1120,Male,33,Houston,Silver,21,3.1,True,56,1747.69,Neutral
+1121,Female,51,Houston,Bronze,18,4.8,True,81,1949.73,Satisfied
+1122,Male,36,San Francisco,Gold,6,3.4,True,57,1141.6,Neutral
+1123,Female,51,New York,Bronze,6,3.5,True,109,1121.83,Neutral
+1124,Male,40,Los Angeles,Bronze,18,3.2,False,116,1720.97,Neutral
+1125,Female,64,Los Angeles,Bronze,16,3.4,True,38,1703.59,Neutral
+1126,Female,42,Los Angeles,Gold,23,4.1,True,77,1920.18,Satisfied
+1127,Male,42,Seattle,Platinum,3,3.4,False,119,1137.63,Neutral
+1128,Female,30,Houston,Gold,17,3.1,False,88,1737.85,Neutral
+1129,Female,23,Miami,Gold,20,4.1,False,10,2014.72,Satisfied
+1130,Male,26,Miami,Platinum,8,3.9,False,111,1287.39,Neutral
+1131,Female,37,New York,Platinum,19,4.6,True,4,2129.31,Satisfied
+1132,Male,20,Los Angeles,Bronze,20,2.9,False,101,1456.92,Neutral
+1133,Female,33,Chicago,Bronze,12,4.0,True,68,1442.83,Neutral
+1134,Male,41,Seattle,Silver,5,4.0,False,117,1241.62,Neutral
+1135,Female,53,Chicago,Platinum,5,2.6,False,55,1146.11,Neutral
+1136,Female,41,Los Angeles,Gold,5,3.8,False,99,1182.5,Neutral
+1137,Female,55,Seattle,Bronze,15,3.4,True,41,1574.74,Neutral
+1138,Male,35,Miami,Gold,2,3.9,True,8,1112.23,Neutral
+1139,Female,56,Seattle,Platinum,23,2.9,False,27,2166.02,Satisfied
+1140,Female,20,Miami,Gold,4,4.6,False,88,1226.75,Neutral
+1141,Male,49,Houston,Bronze,11,3.9,True,23,1534.03,Neutral
+1142,Male,45,Chicago,Gold,20,4.1,False,33,2205.24,Satisfied
+1143,Male,59,Chicago,Gold,2,4.2,True,107,1131.07,Neutral
+1144,Male,59,Seattle,Gold,19,3.6,False,109,1881.73,Satisfied
+1145,Male,18,Miami,Bronze,19,3.6,True,28,1715.93,Neutral
+1146,Male,21,Miami,Silver,6,3.5,False,55,1117.61,Neutral
+1147,Female,64,San Francisco,Platinum,13,3.2,True,8,1730.39,Neutral
+1148,Female,27,Seattle,Silver,15,2.8,False,45,1608.31,Neutral
+1149,Male,36,San Francisco,Bronze,18,3.1,False,75,1655.99,Neutral
+1150,Male,59,Chicago,Gold,20,3.4,False,94,1919.2,Neutral
